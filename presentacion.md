@@ -1,6 +1,4 @@
 # Presentación
-Hola! Mi nombre es [COMPLETAR].
+Hola! Soy Lucho.
 
-En mi tiempo libre me gusta...
-
-Mi instrucción favorita del manual de intel es...
+Sisi hola!
