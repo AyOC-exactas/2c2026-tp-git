@@ -1,6 +1,7 @@
 # Presentación
-Hola! Mi nombre es [COMPLETAR].
 
-En mi tiempo libre me gusta...
+Hola! Mi nombre es Manuel Torrado.
 
-Mi instrucción favorita del manual de intel es...
+En mi tiempo libre me gusta... hacer tps de git desde 0, si!!!
+
+Mi instrucción favorita del manual de intel es... xor! te imaginas usar una variable extra para intercambiar valores? Yo tampoco!
